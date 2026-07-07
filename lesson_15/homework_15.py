@@ -175,3 +175,5 @@ print(datetime.datetime.now().strftime("%d.%m.%Y %H:%M:%S"))
 #     if os.path.getsize("log.txt") > 0: # Проверка на объём, если нет, то сначала переходит на новую строчку
 #         f.write('\n')
 #     f.write(datetime.datetime.now().strftime("%d.%m.%Y %H:%M:%S")+' Запуск программы')
+
+# Добавил сюда для пуша
