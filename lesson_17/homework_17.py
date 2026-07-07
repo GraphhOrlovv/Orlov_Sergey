@@ -174,3 +174,5 @@ import random
 #     return length + width
 #
 # print(area.__annotations__)
+
+# Добавил сюда для пуша

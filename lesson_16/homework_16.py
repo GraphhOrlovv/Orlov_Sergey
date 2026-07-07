@@ -253,3 +253,5 @@ products = [("Телефон", 500), ("Ноутбук", 1000), ("Планшет"
 # products.sort(key=lambda i: i[1])
 #
 # print(products)
+
+# Добавил сюда для пуша
