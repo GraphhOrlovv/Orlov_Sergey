@@ -5,3 +5,5 @@ def add(a, b):
 
 def multiply(a, b):
     return a * b
+
+# Добавил сюда для пуша
